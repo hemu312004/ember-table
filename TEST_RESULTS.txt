@@ -1,0 +1,16 @@
+test_capacity_concurrent_cancellation (test_app.TestApp.test_capacity_concurrent_cancellation) ... ok
+test_csrf_and_auth (test_app.TestApp.test_csrf_and_auth) ... ok
+test_isolation (test_app.TestApp.test_isolation) ... ok
+test_kitchen_order_transitions_and_inventory (test_app.TestApp.test_kitchen_order_transitions_and_inventory) ... ok
+test_order_exact_total_idempotent (test_app.TestApp.test_order_exact_total_idempotent) ... ok
+test_persistence_and_entry (test_app.TestApp.test_persistence_and_entry) ... ok
+test_server_price_and_validation (test_app.TestApp.test_server_price_and_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.712s
+
+OK
+PASS: production static adapter — idempotency, rollback, inventory, kitchen gate, seating capacity, cancellation, and refresh persistence
+Node syntax check PASS
+
+Chromium UI smoke: test implemented; cannot run here because system Chromium executable is missing and official Playwright browser download returns HTTP 403.
