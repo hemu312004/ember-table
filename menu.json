@@ -1,0 +1,7 @@
+[
+{"id":"pizza","name":"The Hearth Margherita","category":"From the oven","description":"San Marzano tomatoes, torn mozzarella, fragrant basil and a blistered sourdough crust.","price":1800,"stock":24,"image":"assets/pizza.webp","tags":["Vegetarian","Signature"]},
+{"id":"salmon","name":"Miso Ember Salmon","category":"From the fire","description":"Miso-glazed salmon, seasonal greens and a charred lemon.","price":2800,"stock":18,"image":"assets/salmon.webp","tags":["Gluten-free"]},
+{"id":"pasta","name":"Forest Pappardelle","category":"From the fire","description":"Hand-cut ribbons, wild mushrooms, herbs and a velvety parmesan sauce.","price":2400,"stock":20,"image":"assets/pasta.webp","tags":["Vegetarian"]},
+{"id":"steak","name":"Wood-Grilled Steak","category":"From the fire","description":"Grilled steak, chimichurri, roast vegetables and resting juices.","price":3800,"stock":12,"image":"assets/steak.webp","tags":["Signature"]},
+{"id":"cake","name":"Burnt Basque Cheesecake","category":"To finish","description":"Caramelized top, silky center and seasonal berries.","price":1100,"stock":22,"image":"assets/cake.webp","tags":["Vegetarian"]}
+]
